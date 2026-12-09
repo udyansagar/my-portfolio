@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="60%" r="65%">
+      <stop offset="0%" stop-color="#282b33" />
+      <stop offset="65%" stop-color="#15171c" />
+      <stop offset="100%" stop-color="#0d0f13" />
+    </radialGradient>
+    <linearGradient id="bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e5360" />
+      <stop offset="100%" stop-color="#1d2026" />
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2128" />
+      <stop offset="100%" stop-color="#111318" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)" />
+  <ellipse cx="300" cy="655" rx="170" ry="24" fill="#000000" opacity="0.55" />
+
+  <!-- Monitor Stand -->
+  <g transform="translate(300, 560)" filter="url(#shadow)">
+    <polygon points="-18,0 18,0 28,72 -28,72" fill="#2b2f38" stroke="#525662" stroke-width="1" />
+    <rect x="-78" y="68" width="156" height="12" rx="6" fill="#3a3f4b" stroke="#6b7280" stroke-width="1" />
+  </g>
+
+  <!-- Angled Studio Monitor -->
+  <g transform="translate(105, 315) skewY(-7)" filter="url(#shadow)">
+    <rect x="0" y="0" width="385" height="252" rx="14" fill="url(#bezel)" stroke="#6c7280" stroke-width="2" />
+    <rect x="12" y="12" width="361" height="218" rx="8" fill="url(#screen)" />
+    <!-- Top Browser Chrome -->
+    <rect x="26" y="26" width="333" height="22" rx="4" fill="#262a33" />
+    <circle cx="38" cy="37" r="3.5" fill="#6b7280" />
+    <circle cx="50" cy="37" r="3.5" fill="#6b7280" />
+    <circle cx="62" cy="37" r="3.5" fill="#6b7280" />
+    <rect x="115" y="33" width="140" height="8" rx="4" fill="#3b404d" />
+
+    <!-- Wireframe Hero Block -->
+    <rect x="26" y="60" width="160" height="82" rx="6" fill="#252932" stroke="#4b5160" stroke-width="1.2" />
+    <line x1="36" y1="70" x2="176" y2="132" stroke="#4b5160" stroke-width="1.2" />
+    <line x1="176" y1="70" x2="36" y2="132" stroke="#4b5160" stroke-width="1.2" />
+
+    <!-- Wireframe Right Text Column -->
+    <rect x="200" y="64" width="110" height="12" rx="3" fill="#9ca3af" opacity="0.7" />
+    <rect x="200" y="84" width="148" height="8" rx="2.5" fill="#6b7280" opacity="0.55" />
+    <rect x="200" y="99" width="132" height="8" rx="2.5" fill="#6b7280" opacity="0.45" />
+    <rect x="200" y="120" width="66" height="20" rx="10" fill="#d1d5db" opacity="0.85" />
+
+    <!-- Wireframe 3-Card Row -->
+    <rect x="26" y="156" width="102" height="58" rx="6" fill="#232730" stroke="#3f4452" stroke-width="1" />
+    <rect x="141" y="156" width="102" height="58" rx="6" fill="#232730" stroke="#3f4452" stroke-width="1" />
+    <rect x="256" y="156" width="102" height="58" rx="6" fill="#232730" stroke="#3f4452" stroke-width="1" />
+    <rect x="38" y="168" width="44" height="6" rx="2" fill="#9ca3af" opacity="0.5" />
+    <rect x="153" y="168" width="44" height="6" rx="2" fill="#9ca3af" opacity="0.5" />
+    <rect x="268" y="168" width="44" height="6" rx="2" fill="#9ca3af" opacity="0.5" />
+  </g>
+</svg>

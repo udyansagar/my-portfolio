@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="60%" r="65%">
+      <stop offset="0%" stop-color="#2a2d35" />
+      <stop offset="65%" stop-color="#15171c" />
+      <stop offset="100%" stop-color="#0d0f13" />
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e525d" />
+      <stop offset="100%" stop-color="#1d1f25" />
+    </linearGradient>
+    <linearGradient id="ringLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4d7de" />
+      <stop offset="100%" stop-color="#8b909b" />
+    </linearGradient>
+    <linearGradient id="dartMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb" />
+      <stop offset="50%" stop-color="#6b7280" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#000000" flood-opacity="0.72" />
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)" />
+  <ellipse cx="300" cy="655" rx="175" ry="26" fill="#000000" opacity="0.55" />
+
+  <!-- Concentric 3D Bullseye Target -->
+  <g transform="translate(295, 470) scale(0.92, 1) rotate(-10)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="168" fill="url(#ringOuter)" stroke="#626775" stroke-width="2" />
+    <circle cx="0" cy="0" r="134" fill="url(#ringLight)" />
+    <circle cx="0" cy="0" r="100" fill="url(#ringOuter)" />
+    <circle cx="0" cy="0" r="66" fill="url(#ringLight)" />
+    <circle cx="0" cy="0" r="32" fill="#17191e" stroke="#9ca3af" stroke-width="2" />
+    <circle cx="0" cy="0" r="9" fill="#d1d5db" />
+  </g>
+
+  <!-- Sleek Dark Dart hitting center -->
+  <g transform="translate(295, 470)" filter="url(#shadow)">
+    <!-- Shadow line on target -->
+    <line x1="0" y1="0" x2="115" y2="55" stroke="#000000" stroke-width="10" stroke-linecap="round" opacity="0.45" />
+    <!-- Shaft -->
+    <line x1="2" y1="-2" x2="138" y2="-112" stroke="url(#dartMetal)" stroke-width="9" stroke-linecap="round" />
+    <!-- Grip rings -->
+    <line x1="46" y1="-37" x2="62" y2="-50" stroke="#111317" stroke-width="10" stroke-linecap="round" />
+    <!-- Fins -->
+    <polygon points="108,-88 158,-154 148,-102" fill="#2b2f38" stroke="#9ca3af" stroke-width="1.5" />
+    <polygon points="108,-88 182,-112 138,-112" fill="#1b1e24" stroke="#6b7280" stroke-width="1.5" />
+    <polygon points="108,-88 134,-146 120,-98" fill="#3a3f4a" stroke="#9ca3af" stroke-width="1" />
+  </g>
+</svg>
